@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CDs Mobile Auto Detailing</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0b0b0b;
+      color: white;
+    }
+
+    header {
+      background: linear-gradient(135deg, #6a0dad, #d3d3d3);
+      padding: 60px 20px;
+      text-align: center;
+      animation: fadeDown 1s ease;
+      color: white;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.8em;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.3em;
+      opacity: 0.9;
+    }
+
+    .text-btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 0;
+      background: none;
+      color: #00c6ff;
+      text-decoration: underline;
+      font-size: 18px;
+      border: none;
+      cursor: pointer;
+    }
+
+    nav {
+      background: #111;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav button {
+      background: #7b1fa2;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      margin: 5px;
+      cursor: pointer;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    nav button:hover {
+      background: #9c27b0;
+      transform: scale(1.1);
+    }
+
+    section {
+      padding: 40px;
+      display: none;
+      animation: fadeUp 0.6s ease;
+    }
+
+    .active {
+      display: block;
+    }
+
+    .card {
+      background: #111;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+      background: #1a1a1a;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      border-radius: 8px;
+      border: none;
+    }
+
+    .submit-btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 15px 25px;
+      background: #00c853;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 18px;
+      transition: 0.3s;
+      border: none;
+      cursor: pointer;
+    }
+
+    .submit-btn:hover {
+      background: #00e676;
+      transform: scale(1.1);
+    }
+
+    .review {
+      background: #222;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 8px;
+    }
+
+    @keyframes fadeUp {
+      from {opacity: 0; transform: translateY(20px);} 
+      to {opacity: 1; transform: translateY(0);} 
+    }
+
+    @keyframes fadeDown {
+      from {opacity: 0; transform: translateY(-20px);} 
+      to {opacity: 1; transform: translateY(0);} 
+    }
+  </style>
+</head>
+<body>
+
+<header>
+<h1>CDs Mobile Auto Detailing</h1>
+<p>Professional Car Detailing in Conroe, Houston, and The Woodlands, Texas</p>
+<button class="text-btn" onclick="window.location.href='sms:5702663739'">Text Now: 570-266-3739</button>
+</header>
+
+<nav>
+<button onclick="showSection('home')">Home</button>
+<button onclick="showSection('services')">Services</button>
+<button onclick="showSection('pricing')">Pricing</button>
+<button onclick="showSection('reviews')">Reviews</button>
+<button onclick="showSection('about')">About</button>
+<button onclick="showSection('contact')">Contact</button>
+</nav>
+
+<section id="home" class="active">
+<h2>Welcome</h2>
+<div class="card">
+<p>CDs Mobile Auto Detailing provides professional, high-quality detailing services. We come to you and make your vehicle look brand new.</p>
+<img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=800&q=80" alt="Car covered in foam (Option 1)">
+</div>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+<div class="card">
+<h3>Exterior Detail</h3>
+<p>Hand wash, wax, tire shine, and full exterior cleaning.</p>
+</div>
+<div class="card">
+<h3>Interior Detail</h3>
+<p>Vacuum, wipe down, stain removal, and deep interior cleaning.</p>
+</div>
+<div class="card">
+<h3>Full Detail</h3>
+<p>Complete interior and exterior detail package.</p>
+</div>
+</section>
+
+<section id="pricing">
+<h2>Pricing</h2>
+<div class="card">
+<p><strong>Exterior Detail:</strong> $50–$100</p>
+<p><strong>Interior Detail:</strong> $60–$120</p>
+<p><strong>Full Detail:</strong> $120–$200</p>
+</div>
+</section>
+
+<section id="reviews">
+<h2>Customer Reviews</h2>
+<div class="card">
+<form id="reviewForm">
+<input type="text" id="reviewName" placeholder="Your Name" required>
+<textarea id="reviewText" placeholder="Your Review" required></textarea>
+<button type="submit" class="submit-btn">Submit Review</button>
+</form>
+<div id="reviewsList"></div>
+</div>
+</section>
+
+<section id="about">
+<h2>About CDs</h2>
+<div class="card">
+<p>CDs Mobile Auto Detailing is dedicated to providing high-quality detailing services in Conroe, Houston, and The Woodlands, Texas. We focus on quality, convenience, and customer satisfaction.</p>
+<h3>Service Areas</h3>
+<ul>
+<li>Conroe, Texas</li>
+<li>Houston, Texas</li>
+<li>The Woodlands, Texas</li>
+</ul>
+<h3>Hours</h3>
+<ul>
+<li><strong>Monday–Friday:</strong> 4:00 PM – 8:00 PM</li>
+<li><strong>Saturday:</strong> 10:00 AM – 6:00 PM</li>
+<li><strong>Sunday:</strong> 10:00 AM – 6:00 PM</li>
+</ul>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<div class="card">
+<p>Phone: 570-266-3739</p>
+<p>Email: <a href="mailto:carterbrunn12@gmail.com" style="color: #00c6ff; text-decoration: none;">carterbrunn12@gmail.com</a></p>
+<form onsubmit="alert('Thank you for your booking request! We will contact you soon.'); return false;">
+<input type="text" name="name" placeholder="Your Name" required>
+<input type="email" name="email" placeholder="Your Email" required>
+<input type="tel" name="phone" placeholder="Your Phone Number" required>
+<select name="service" required>
+<option value="Exterior">Exterior Detail</option>
+<option value="Interior">Interior Detail</option>
+<option value="Full">Full Detail</option>
+</select>
+<input type="datetime-local" name="date" required>
+<textarea name="notes" placeholder="Additional Notes"></textarea>
+<button type="submit" class="submit-btn">Submit Booking</button>
+</form>
+</div>
+</section>
+
+<footer>
+<p>© 2026 CDs Mobile Auto Detailing</p>
+</footer>
+
+<script>
+function showSection(id) {
+    var sections = document.querySelectorAll('section');
+    sections.forEach(function(section) {
+        section.classList.remove('active');
+    });
+    document.getElementById(id).classList.add('active');
+}
+
+var reviewForm = document.getElementById('reviewForm');
+var reviewsList = document.getElementById('reviewsList');
+reviewForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('reviewName').value;
+    var text = document.getElementById('reviewText').value;
+    var reviewDiv = document.createElement('div');
+    reviewDiv.classList.add('review');
+    reviewDiv.innerHTML = '<strong>' + name + '</strong><p>' + text + '</p>';
+    reviewsList.prepend(reviewDiv);
+    reviewForm.reset();
+});
+</script>
+
+</body>
+</html>
